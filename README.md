@@ -1,6 +1,6 @@
-# Mini Projeto de API com Node.js, Express e Prisma
+# Mini Projeto de API com Node.js, Fastify e Prisma
 
-Este é um mini projeto de API RESTful desenvolvido com Node.js, Express e Prisma ORM, focado na autenticação de usuários.
+Este é um mini projeto de API RESTful desenvolvido com Node.js, Fastify e Prisma ORM, focado na autenticação de usuários.
 
 ## 📋 Descrição
 
@@ -15,7 +15,7 @@ O projeto utiliza TypeScript para tipagem estática, Prisma como ORM para intera
 
 - **Node.js** - Ambiente de execução JavaScript
 - **TypeScript** - Superset tipado do JavaScript
-- **Express.js** - Framework web para Node.js
+- **Fastify** - Framework web para Node.js
 - **Prisma ORM** - ORM moderno para Node.js e TypeScript
 - **PostgreSQL** - Banco de dados relacional
 - **Docker** - Containerização da aplicação e serviços
@@ -35,7 +35,7 @@ src/
 │   └── use-cases/          # Casos de uso da aplicação (business logic)
 ├── infra/
 │   ├── controllers/        # Controladores HTTP
-│   ├── middlewares/        # Middlewares Express (autenticação, tratamento de erros)
+│   ├── middlewares/        # Middlewares Fastify (autenticação, tratamento de erros)
 │   └── routes/             # Definição das rotas da API
 ├── lib/
 │   └── prisma/             # Configuração e cliente Prisma
@@ -179,7 +179,7 @@ model User {
 - `@prisma/client` - Cliente Prisma para acesso ao banco
 - `bcrypt` - Hash de senhas
 - `dotenv` - Carregamento de variáveis de ambiente
-- `express` - Framework web
+- `fastify` - Framework web
 - `jsonwebtoken` - Geração e verificação de JWT
 - `pg` - Driver PostgreSQL
 - `zod` - Validação de esquemas
